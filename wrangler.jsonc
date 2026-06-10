@@ -1,5 +1,21 @@
 {
   "name": "waitlist-api-template",
   "main": "src/index.ts",
-  "compatibility_date": "2026-06-09"
+  "compatibility_date": "2026-06-09",
+
+  "env": {
+    "staging": {
+      "vars": {
+        "ENVIRONMENT": "staging",
+        "CF_ACCESS_DOMAIN": "https://jomiwalelekhan.cloudflareaccess.com",
+        "POLICY_AUD": "50a8a95f9f5fcca4bb0117c3ba56f984e2f9bd8e63834b51623bcdc2663eeb82"
+      }
+    },
+
+    "production": {
+      "vars": {
+        "ENVIRONMENT": "production"
+      }
+    }
+  }
 }

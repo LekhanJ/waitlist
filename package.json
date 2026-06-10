@@ -5,11 +5,15 @@
   "private": true,
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "tsx watch src/main.ts",
     "build": "tsc",
     "start": "node dist/main.js",
     "generate": "drizzle-kit generate",
-    "migrate": "drizzle-kit migrate"
+    "migrate": "drizzle-kit migrate",
+    "dev": "wrangler dev",
+    "dryrun:staging": "wrangler deploy --dry-run --env staging",
+    "dryrun:prod": "wrangler deploy --dry-run --env production",
+    "deploy:staging": "wrangler deploy --env staging",
+    "deploy:prod": "wrangler deploy --env production"
   },
   "devDependencies": {
     "@types/bun": "latest"
@@ -19,6 +23,7 @@
   },
   "dependencies": {
     "hono": "^4.12.25",
+    "jose": "^6.2.3",
     "wrangler": "^4.99.0"
   }
 }
